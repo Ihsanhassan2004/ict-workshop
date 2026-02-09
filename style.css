@@ -1,0 +1,36 @@
+h1{
+    color: rebeccapurple;
+    text-align: center;
+}
+p{
+    color:red;
+    border: 2px;
+    border-style: double;
+    border-color: black;
+}
+ul{
+    list-style: upper-roman;
+}
+.r1{
+    background-color: brown;
+    border: 2;
+    border-style:dotted ;
+    padding: 50px 25px;
+    margin: 50px;
+
+}
+img{
+    border: 3px;
+    background-color: chartreuse;
+    border-style:solid;
+}
+table{
+    background-color: lightcoral;
+}
+#_12{
+    color: red;
+}
+th,td{
+    text-align: center;
+    border: 1;
+}
